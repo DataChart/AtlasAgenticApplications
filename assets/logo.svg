@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 72" role="img" aria-label="Atlas logo: a rocket shaped like the letter A">
+  <clipPath id="a"><path d="M32 1C38 7 41 14 43.500 21L59 60H45.500L41 48H23L18.500 60H5L20.500 21C23 14 26 7 32 1Z"/></clipPath>
+  <g clip-path="url(#a)">
+    <path fill="#2f9fe0" d="M0 0H64V72H0Z"/>
+    <path fill="#de2f25" d="M0 0H64V15Q32 21 0 15ZM0 48H64V72H0Z"/>
+  </g>
+  <path d="M32 25.500L38 39H26Z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path fill="#ff8a1f" d="M26 51.500H38C38.500 60 35.500 65 32 71C28.500 65 25.500 60 26 51.500Z"/>
+</svg>

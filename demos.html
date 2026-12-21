@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demos | Atlas Agentic Applications</title>
+<meta name="description" content="Try early versions of Mindmap and Unsubscribe Enforcement in your browser.">
+<meta property="og:title" content="Demos | Atlas Agentic Applications">
+<meta property="og:description" content="Try early versions of Mindmap and Unsubscribe Enforcement in your browser.">
+<meta name="theme-color" content="#9bd8fb">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="41"><span>Atlas<small>Agentic Applications</small></span></a>
+  <nav aria-label="Main"><a href="products.html">Products</a><a href="demos.html" aria-current="page">Demos</a></nav>
+</header>
+<main>
+<section class="head band stack">
+  <h1>Try what we're still building</h1>
+  <p class="lead">These are early demos of unfinished products. They run in this page, and nothing you type is sent or saved.</p>
+  <div class="actions"><a class="btn dark" href="#mindmap">Mindmap</a><a class="btn dark" href="#unsubscribe">Unsubscribe Enforcement</a></div>
+</section>
+
+<section class="band demo" id="mindmap">
+  <div class="stack"><h2>Sort a journal entry with Mindmap</h2><p>Edit the entry or write your own, then sort it. If a sentence lands in the wrong place, move it.</p></div>
+  <div class="panel">
+    <div class="demo-grid">
+      <div class="entry">
+        <label for="entry">Journal entry</label>
+        <textarea id="entry">The client meeting moved to Thursday, so I have to redo the slides. Called Mom on the way home. She told the lake story again and I didn't hurry her. Studied for the final until ten. Ran two miles, first time since summer.</textarea>
+        <button class="btn" id="sort" type="button">Sort my entry</button>
+        <ul class="sorted" id="sorted"></ul>
+      </div>
+      <div class="result">
+        <h3>Where your words went</h3>
+        <div class="pie" id="pie" aria-hidden="true"></div>
+        <ul class="key" id="pie-key" aria-live="polite"></ul>
+      </div>
+    </div>
+    <p class="note">This demo matches on keywords, so it will sometimes guess wrong.</p>
+  </div>
+  <a class="link" href="products/mindmap.html">Read the Mindmap overview</a>
+</section>
+
+<section class="band sky demo" id="unsubscribe">
+  <div class="stack"><h2>Make an unsubscribe stick</h2><p>Unsubscribe from a sender, skip ahead a week, and see what comes back. Switch enforcement off to compare.</p></div>
+  <div class="panel">
+    <header id="week">Sample inbox, week 1</header>
+    <div class="bar"><label class="check"><input type="checkbox" id="enforce" checked>Unsubscribe Enforcement</label><button class="btn" id="next-week" type="button">Skip ahead a week</button></div>
+    <p class="say" id="say" role="status"></p>
+    <ul class="mail" id="inbox"></ul>
+    <p class="note">This is a simulation with made-up senders. It does not connect to a real mailbox.</p>
+  </div>
+  <a class="link" href="products/unsubscribe-enforcement.html">Read the Unsubscribe Enforcement overview</a>
+</section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="index.html"><span>Atlas<small>Agentic Applications</small></span></a>
+  <a href="products.html">Products</a>
+  <a href="demos.html">Demos</a>
+  <a href="products/mindmap.html">Mindmap</a>
+  <a href="products/unsubscribe-enforcement.html">Unsubscribe Enforcement</a>
+</footer>
+<script src="assets/demos.js"></script>
+</body>
+</html>
